@@ -15,7 +15,7 @@ A curated list of DeepSeek Harness Skills, plugins, samples, and starter kits.
 
 ## Plugins and bridges
 
-_Coming soon — add yours._
+- [DSH Explore](https://github.com/beacon-ai-labs/dsh-explore) — searches interactive projects from chat and opens previews in the Harness sidebar.
 
 ## Samples and examples
 
